@@ -3,12 +3,12 @@
   "version": "0.1.0",
   "private": true,
   "scripts": {
-    "dev": "next dev",
-    "build": "next build && next export",
-    "start": "next start",
+    "dev": "node init && next dev",
+    "build": "node init && next build && next export",
+    "start": "node init && next start",
     "lint": "next lint",
     "storybook": "start-storybook -p 6006",
-    "build-storybook": "build-storybook"
+    "build-storybook": "node init && build-storybook"
   },
   "dependencies": {
     "@types/node": "18.14.5",
